@@ -1,0 +1,145 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fff5f7;
+}
+
+/* Header */
+header {
+    background: #b8c9e8;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 5px;
+}
+
+/* Navigation */
+nav {
+    background: #e6e6fa;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 12px;
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #8296bd;
+    text-decoration: underline;
+}
+
+/* Home */
+.home {
+    text-align: center;
+    padding: 40px;
+}
+
+img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid #b8c9e8;
+    object-fit: cover;
+}
+
+/* Sections */
+section {
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    width: 80%;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+h2 {
+    color: #8296bd;
+}
+
+/* Button */
+button {
+    background: #b8c9e8;
+    color: #333;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #91a8d0;
+}
+
+/* Footer */
+footer {
+    background: #b8c9e8;
+    color: #333;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+/* About */
+.about {
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    width: 80%;
+    box-shadow: 0 2px 8px #ddd;
+    text-align: center;
+}
+
+.about p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.8;
+}
+/* Skills */
+.skill {
+    background: #e6e6fa;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 5px;
+}
+
+/* Education */
+.education-box {
+    border-left: 5px solid #b8c9e8;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+/* Contact */
+.contact-box {
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Responsive */
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    section {
+        width: 85%;
+    }
+
+    .home {
+        padding: 20px;
+    }
+}

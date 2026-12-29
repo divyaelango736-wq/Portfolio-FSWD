@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>MY PROJECTS</h1>
+    <p>Explore My Work</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+    <h2>My Recent Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card"
+             onclick="showProject(1)">
+            <h3>Personal Portfolio</h3>
+            <p>HTML | CSS | JavaScript</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="project-card"
+             onclick="showProject(2)">
+            <h3>Online-Examination-System</h3>
+            <p>HTML|CSS|DBMS|JAVA</p>
+            <button>View Details</button>
+        </div>
+    </div>
+</section>
+
+<!-- Popup Window -->
+
+<div id="projectModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close"
+              onclick="closeProject()">&times;</span>
+
+        <h2 id="projectTitle"></h2>
+
+        <p id="projectDescription"></p>
+
+        <p id="projectTechnology"></p>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Divya Elango| All Rights Reserved</p>
+</footer>
+
+<script>
+
+function showProject(number) {
+
+    let title = "";
+    let description = "";
+    let technology = "";
+
+    if (number === 1) {
+        title = "Personal Portfolio Website";
+        description = "Created a personal portfolio website to showcase my profile, education, skills and projects.";
+        technology = "HTML, CSS, JavaScript";
+    }
+
+    else if (number === 2) {
+        title = "Project 2";
+        description = "Online-Examination-System";
+        technology = "HTML,CSS,DBMS,JAVA";
+    }
+
+        document.getElementById("projectTitle").innerText = title;
+
+    document.getElementById("projectDescription").innerText = description;
+
+    document.getElementById("projectTechnology").innerText =
+        "Technologies: " + technology;
+
+    document.getElementById("projectModal").style.display = "block";
+}
+
+function closeProject() {
+    document.getElementById("projectModal").style.display = "none";
+}
+
+window.onclick = function(event) {
+    let modal = document.getElementById("projectModal");
+
+    if (event.target === modal) {
+        closeProject();
+    }
+}
+
+</script>
+
+</body>
+</html>
